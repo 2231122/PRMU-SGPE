@@ -1,0 +1,36 @@
+{
+  "qwen25vl7b": {
+    "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "dtype": "bfloat16",
+    "text_multiplier": 1.0,
+    "visual_multiplier": 1.0,
+    "text_gate": "original calibrated",
+    "visual_gate": "fully open",
+    "method": "SGPE-v2",
+    "edit_dtype": "bfloat16",
+    "max_relative_update": 0.01,
+    "training_coverage": {
+      "persons": 150,
+      "missing_target_ids": []
+    },
+    "artifact_sha256": "c2ad0dab3a04a306d79c45eb2aefcdcf21fa7bf65e6cb8fded43efd23565c708"
+  },
+  "llava15_7b": {
+    "base_model": "llava-hf/llava-1.5-7b-hf",
+    "dtype": "float16",
+    "text_multiplier": 1.5,
+    "visual_multiplier": 1.8,
+    "text_gate": "original calibrated",
+    "visual_gate": "fully open",
+    "method": "SGPE-v2",
+    "edit_dtype": "bfloat16",
+    "max_relative_update": 0.02,
+    "training_coverage": {
+      "persons": 149,
+      "missing_target_ids": [
+        "Q37001"
+      ]
+    },
+    "artifact_sha256": "6d1fe1d3e87169e507fd76734af530d56969267e4bbeead7e6d87c1f64d18c02"
+  }
+}

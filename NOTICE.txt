@@ -1,0 +1,19 @@
+PRMU SGPE Evaluation - Source notice
+
+This code snapshot was assembled from PRMU_Test_R1. It contains the SGPE
+runtime, inference helpers, fixed evaluation protocol, logging, and tests.
+It does not include the upstream SGPE artifact-construction pipeline.
+
+No project-wide license grant is made by this notice. Before a public
+open-source release, the rights holder must choose a license and verify
+the provenance and required notices of incorporated source code.
+
+Model checkpoints (Qwen and LLaVA), PRMU data and images, MMBench data,
+and SGPE artifacts are not distributed in this code snapshot. Obtain and
+use them according to their respective licenses and permissions. Installing
+dependencies does not change their licenses. Refer to the upstream projects
+and model/dataset repositories for their terms.
+
+The original acceptance logs and machine-specific records are not included.
+Numerical acceptance thresholds are project-specific evaluation conventions,
+not a certification or a guarantee that factual information is inaccessible.
